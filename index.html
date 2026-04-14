@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sliding Image Puzzle</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="controls">
+        <input type="file" id="imageUpload" accept="image/*">
+        <button id="finishBtn" disabled>Finish & Check!</button>
+    </div>
+
+    <div class="game-area">
+        <img id="hintImg" src="https://picsum.photos/id/1015/300/300" alt="">
+        <div id="board"></div>
+        <div class="side-panel">
+            <h3>Outside Piece</h3>
+            <div id="outsidePieceContainer"></div>
+        </div>
+    </div>
+
+    <h2 id="message"></h2>
+    <script src="script.js"></script>
+</body>
+</html>

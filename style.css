@@ -1,0 +1,86 @@
+body {
+    font-family: sans-serif;
+    background-color: #222;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+}
+ 
+.controls {
+    margin-bottom: 20px;
+    display: flex;
+    gap: 15px;
+}
+
+button {
+    padding: 10px 20px;
+    cursor: pointer;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-weight: bold;
+}
+
+button:disabled {
+    background-color: #555;
+    cursor: not-allowed;
+}
+
+.game-area {
+    display: flex;
+    gap: 40px;
+    align-items: flex-start;
+}
+
+/* 3x3 Grid, 300px total (3 columns of 100px) */
+#board {
+    display: grid;
+    grid-template-columns: repeat(3, 100px);
+    grid-template-rows: repeat(3, 100px);
+    gap: 2px; /* Small gap to see the pieces */
+    background-color: #111;
+    border: 4px solid #444;
+}
+
+.tile {
+    width: 100px;
+    height: 100px;
+    background-size: 300px 300px; /* Forces the image to fit our 300x300 board size */
+    cursor: pointer;
+    transition: transform 0.1s ease-in-out;
+}
+
+.tile:active {
+    transform: scale(0.95);
+}
+
+.empty-slot {
+    width: 100px;
+    height: 100px;
+    background-color: #333; /* Dark gray to show it's empty */
+}
+
+.side-panel {
+    text-align: center;
+}
+
+#outsidePieceContainer {
+    width: 100px;
+    height: 100px;
+    border: 2px dashed #888;
+    margin: 0 auto;
+}
+
+#message {
+    margin-top: 20px;
+    min-height: 30px;
+    color: #4CAF50;
+}
+
+#hintImg{
+    width: 200px;
+    filter: blur(4px);
+}
